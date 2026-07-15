@@ -1,95 +1,89 @@
-# 🌦️ Weather Forecast App
+# 🌤️ Weather Forecast App v2.0
 
-A Java Console Application that fetches real-time weather information using the OpenWeather API.
+A modern JavaFX desktop application that provides real-time weather information for any city using the OpenWeatherMap API.
 
 ---
 
-## 🚀 Features
+## 📌 Features
 
 - 🌍 Search weather by city name
-- 🌡️ Temperature
-- 💧 Humidity
-- 💨 Wind Speed
-- ☁️ Weather Condition
-- ❌ Invalid city handling
-- ⚠️ Empty input validation
-- 🔄 Multiple city search
-- 📡 Live API integration
+- 🌡️ Displays temperature
+- 💧 Shows humidity
+- 🌥️ Weather description
+- 💨 Wind speed
+- 🖥️ Clean JavaFX desktop interface
+- ⚡ Fast API response
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
 - Java 17
+- JavaFX
 - Maven
-- OpenWeather API
-- Gson Library
-- Java HttpClient
+- Gson
+- OpenWeatherMap API
+- VS Code
 
 ---
 
 ## 📂 Project Structure
 
-```text
-src
-└── main
-    └── java
-        └── com
-            └── tanmay
-                ├── api
-                ├── config
-                ├── model
-                ├── service
-                ├── util
-                └── Main.java
+```
+weatherforecastapp/
+│
+├── src/
+├── pom.xml
+├── README.md
+└── .gitignore
 ```
 
-## ▶️ How to Run
+---
+
+## 🚀 How to Run
 
 1. Clone the repository
-2. Open the project in VS Code
-3. Run:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/weatherforecastapp.git
+```
+
+2. Open the project in VS Code.
+
+3. Add your OpenWeatherMap API key.
+
+4. Build the project.
 
 ```bash
 mvn clean install
 ```
 
-4. Run Main.java
+5. Run the application.
 
 ---
 
-## 📷 Sample Output
+## 📷 Screenshot
 
-```text
-==============================
-     WEATHER FORECAST APP
-==============================
-📍 City        : Delhi
-🌡 Temperature : 39.2 °C
-💧 Humidity    : 34 %
-💨 Wind Speed  : 1.8 m/s
-☁ Condition   : Scattered Clouds
-==============================
-```
+> Add your application screenshot here.
 
 ---
 
-## 👨‍💻 Developed By
+## 🔑 API Used
 
-Tanmay Shrivastava
+OpenWeatherMap API
 
-B.Tech CSE Student
+---
+
+## 👨‍💻 Author
+
+**Tanmay Shrivastava**
+
+B.Tech CSE (AI & Data Science)
 
 GLA University
 
-## 🚀 Future Enhancements
+---
 
-- 📍 Search weather using State and Country
-- ⭐ Save favourite cities
-- 🕒 Weather history
-- 📅 5-Day Weather Forecast
-- 🖥️ JavaFX GUI Version
+## ⭐ If you like this project
 
-## 📄 License
-
-This project is developed for learning purposes as part of an internship assignment.
+Give this repository a ⭐ on GitHub.
